@@ -1,0 +1,53 @@
+import '../domain/product.dart';
+
+final dummyProducts = <Product>[
+  const Product(
+    id: 'p1',
+    title: 'Wireless Headphones',
+    description: 'Comfort fit, 30h battery, ANC.',
+    category: 'Electronics',
+    price: 2499,
+    imageUrls: ['https://picsum.photos/seed/headphones/800/600'],
+    rating: 4.5,
+    ratingCount: 1284,
+    stock: 45,
+    sellerId: 's1',
+  ),
+  const Product(
+    id: 'p2',
+    title: 'Running Shoes',
+    description: 'Lightweight, breathable, daily trainer.',
+    category: 'Fashion',
+    price: 3199,
+    imageUrls: ['https://picsum.photos/seed/shoes/800/600'],
+    rating: 4.2,
+    ratingCount: 812,
+    stock: 22,
+    sellerId: 's2',
+  ),
+  const Product(
+    id: 'p3',
+    title: 'Smart Watch',
+    description: 'AMOLED display, GPS, health tracking.',
+    category: 'Electronics',
+    price: 5499,
+    imageUrls: ['https://picsum.photos/seed/watch/800/600'],
+    rating: 4.1,
+    ratingCount: 2031,
+    stock: 18,
+    sellerId: 's1',
+  ),
+  const Product(
+    id: 'p4',
+    title: 'Coffee Maker',
+    description: '1.2L, reusable filter, auto-off.',
+    category: 'Home',
+    price: 1999,
+    imageUrls: ['https://picsum.photos/seed/coffee/800/600'],
+    rating: 4.0,
+    ratingCount: 421,
+    stock: 10,
+    sellerId: 's3',
+  ),
+];
+
